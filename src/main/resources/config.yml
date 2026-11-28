@@ -1,0 +1,15 @@
+dimension:
+  world-name: twisted_void
+  # 0.0 to 1.0. Higher means islands are packed closer. Only affects newly generated chunks.
+  island-density: 0.75
+  # Occasional warden-style darkness effect with a heartbeat.
+  darkness-pulses: true
+
+nunchucks:
+  # Use the textures from the TwistedVoid resource pack. Set to false for a plain stick look.
+  custom-model: true
+  # Melee reach against mobs and players, in blocks (vanilla is 3).
+  reach: 5.0
+  attack-speed: 2.2
+  throw-speed: 1.8
+  throw-cooldown-seconds: 1.0
